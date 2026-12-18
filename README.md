@@ -11,7 +11,7 @@
 - 日期记录只保存在当前设备浏览器 localStorage，不上传到服务器
 
 ## GitHub Pages
-推送到 main 分支后，GitHub Actions 会自动部署。网站地址：
+首次部署前，请在仓库 Settings → Pages → Build and deployment 中将 Source 设为 **GitHub Actions** 并保存；此步骤需要仓库所有者手动完成。此后推送到 main 分支会自动部署。网站地址：
 https://erdaerda.github.io/date-counter-pwa/
 
 ## 手机安装
